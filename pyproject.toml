@@ -12,7 +12,7 @@ authors = [
     {name = "LYTA.EXE", email = "lyta@kubo100x.dev"}
 ]
 maintainers = [
-    {name = "Kubo100x", email = "kubo@users.noreply.github.com"}
+    {name = "kubo", email = "kubo@users.noreply.github.com"}
 ]
 keywords = [
     "ai",
