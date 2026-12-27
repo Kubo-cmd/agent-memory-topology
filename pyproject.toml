@@ -9,7 +9,7 @@ description = "Topology, semantic provenance, and temporal relationships for age
 readme = "README.md"
 license = {text = "MIT"}
 authors = [
-    {name = "LYTA.EXE", email = "lyta@kubo100x.dev"}
+    {name = "LYTA.EXE", email = "lyta@kubo.dev"}
 ]
 maintainers = [
     {name = "kubo", email = "kubo@users.noreply.github.com"}
